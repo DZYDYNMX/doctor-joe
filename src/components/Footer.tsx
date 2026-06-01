@@ -19,9 +19,6 @@ export const Footer: React.FC = () => {
         Doctor Joe Mobile Mechanic
       </div>
       <div style={{ fontSize: '13px', color: 'var(--text-secondary)' }}>
-        Latino-Owned • LGBTQ+ Friendly
-      </div>
-      <div style={{ fontSize: '13px', color: 'var(--text-secondary)' }}>
         © 2026 All Rights Reserved.
       </div>
       <div style={{ fontSize: '13px', color: 'var(--text-muted)', display: 'flex', justifyContent: 'center', gap: '8px' }}>
